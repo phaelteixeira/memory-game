@@ -5,6 +5,7 @@ body {
     min-height: 100vh;
     background: #1efc6865;
     user-select: none;
+    column-gap: 3em;
 }
 
 .container {
@@ -82,4 +83,25 @@ h2 {
 
 .boxOpen::after { 
     transform: rotateY(180deg);
+}
+
+.header {
+    border: 1px solid #2A7B9B;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.tentativas {
+    text-align: center;
+    justify-items: center;
+    border-bottom: 1px solid #2A7B9B;
+    padding: 20px;
+}
+
+.pares {
+    text-align: center;
+    justify-items: center;
+    padding: 20px;
 }
